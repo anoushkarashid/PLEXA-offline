@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "utilisation.v2",
+  "type": "object",
+  "required": ["desk", "utilisation_pct", "stressed"],
+  "properties": {
+    "desk":            {"type": "string"},
+    "utilisation_pct": {"type": "number"},
+    "stressed":        {"type": "boolean"},
+    "breach":          {"type": "boolean"},
+    "limit_m":         {"type": "number"}
+  }
+}

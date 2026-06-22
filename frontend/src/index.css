@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, sans-serif;
+  background: #F4F6F8;
+  color: #1A2330;
+  -webkit-font-smoothing: antialiased;
+}
+.tnum { font-variant-numeric: tabular-nums; }
+
+@keyframes rise { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.rise { animation: rise .35s ease both; }
+@media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+
+/* thin scrollbars in the agent panel */
+.thin::-webkit-scrollbar { width: 8px; }
+.thin::-webkit-scrollbar-thumb { background: #E2E8F0; border-radius: 8px; }
+
+/* integration flow wires */
+.track { position: relative; height: 2px; background: #E2E8F0; border-radius: 2px; }
+.track .dot { position: absolute; top: -3px; height: 8px; width: 8px; border-radius: 50%; background: #004B87; opacity: 0; }
+.track.active .dot { animation: flowR .85s linear infinite; }
+.track.out.active .dot { animation: flowL .85s linear infinite; }
+.track.active { background: linear-gradient(90deg,#E2E8F0,#7FA8D0,#E2E8F0); }
+@keyframes flowR { 0%{left:0;opacity:0} 12%{opacity:1} 88%{opacity:1} 100%{left:100%;opacity:0} }
+@keyframes flowL { 0%{right:0;opacity:0} 12%{opacity:1} 88%{opacity:1} 100%{right:100%;opacity:0} }
+@media (prefers-reduced-motion: reduce){ .track.active .dot,.track.out.active .dot{animation:none} }
+.logline { animation: rise .25s ease both; }

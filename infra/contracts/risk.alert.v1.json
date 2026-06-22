@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "risk.alert.v1",
+  "type": "object",
+  "required": ["event", "severity", "business_date"],
+  "properties": {
+    "event":        {"enum": ["VAR_BREACH", "STRESS_BREACH", "DATA_ANOMALY"]},
+    "severity":     {"enum": ["info", "medium", "high"]},
+    "desk":         {"type": "string"},
+    "business_date":{"type": "string", "format": "date"},
+    "utilisation_pct": {"type": "number"},
+    "var_used_m":   {"type": "number"}
+  }
+}

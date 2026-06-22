@@ -1,0 +1,11 @@
+[
+  {"name": "business_date", "type": "DATE",    "mode": "REQUIRED"},
+  {"name": "desk_id",       "type": "STRING",  "mode": "REQUIRED"},
+  {"name": "book",          "type": "STRING",  "mode": "NULLABLE"},
+  {"name": "instrument",    "type": "STRING",  "mode": "NULLABLE"},
+  {"name": "bucket",        "type": "STRING",  "mode": "REQUIRED"},
+  {"name": "pnl_usd_m",     "type": "NUMERIC", "mode": "REQUIRED"},
+  {"name": "var_used_m",    "type": "NUMERIC", "mode": "NULLABLE"},
+  {"name": "source_feed",   "type": "STRING",  "mode": "NULLABLE"},
+  {"name": "as_of",         "type": "TIMESTAMP","mode": "REQUIRED"}
+]
